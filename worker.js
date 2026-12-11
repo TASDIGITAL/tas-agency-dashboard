@@ -393,6 +393,13 @@ const BASE_STRUCTURES = {
   "appiNNpOvxcRfbZDw": { structure: "newer", tableIds: ["tblhU5yVNhVDwykUt"] }, // Comfylabs — base was migrated to the unified Creative Sheet (Internal & Interface) table; old split tables no longer exist, causing this client to silently return 0 items
   "app6YjwC8LdIMquAl": { structure: "newer", tableIds: ["tblhU5yVNhVDwykUt"] }, // Cabin K9 — same stale-structure bug as Comfylabs/QGS: base has the unified table now, old "older" mapping caused Airtable API 422s (no Status field on the unified table)
   "app1DUKBAz8IAAosL": { structure: "newer", tableIds: ["tblhU5yVNhVDwykUt"] }, // Retimba — base is named "Re Timba" (with a space), which is why name-based search missed it; same missing-Creative-Base-ID gap, found + linked 2026-10-14
+  "appnrbF2AdnUhV6PZ": { structure: "newer", tableIds: ["tblhU5yVNhVDwykUt"] }, // Beech Undies — linked 2026-12-11
+  "app3Rdk7NfRv0PmYn": { structure: "newer", tableIds: ["tblhU5yVNhVDwykUt"] }, // EKON — linked 2026-12-11
+  "appZeHaoa1666QeJt": { structure: "newer", tableIds: ["tblhU5yVNhVDwykUt"] }, // Grasshopper — linked 2026-12-11
+  "appfgBieatp63jIMz": { structure: "newer", tableIds: ["tblhU5yVNhVDwykUt"] }, // Ollwa — linked 2026-12-11
+  "appQxeUajNZBJzjwb": { structure: "newer", tableIds: ["tblhU5yVNhVDwykUt"] }, // Veloria — linked 2026-12-11
+  "appfPITIZFcEGtAvl": { structure: "newer", tableIds: ["tblhU5yVNhVDwykUt"] }, // Welling AI — linked 2026-12-11
+  "appmTZ09rtSELu0hN": { structure: "newer", tableIds: ["tblhU5yVNhVDwykUt"] }, // Winning Assistants — linked 2026-12-11
   "appDWZZk0Uuw1GLw7": { structure: "newer", tableIds: ["tblhU5yVNhVDwykUt"] }, // Piximperfect — base already existed, Creative Base ID was just never linked on the Clients record; found + linked 2026-10-14
 };
 
